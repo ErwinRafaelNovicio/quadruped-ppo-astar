@@ -1,0 +1,4 @@
+map,outcome,success,time to goal [s],final goal error [m],planned length [m],executed length [m],path ratio,mean cross-track [m],max cross-track [m],min footprint clearance [m],collision steps,first collision [s],mean speed [m/s]
+easy,goal,True,25.24,0.17,8.885,9.03,1.016,0.024,0.084,0.517,0,,0.337
+medium,goal,True,44.82,0.182,12.459,12.598,1.011,0.029,0.106,0.375,0,,0.27
+hard,goal,True,34.76,0.171,10.738,10.679,0.994,0.026,0.102,0.215,0,,0.299

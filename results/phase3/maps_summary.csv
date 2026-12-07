@@ -1,0 +1,4 @@
+map,obstacles (excl. room),grid [cells],occupied [%],forbidden after inflation [%],start clearance [m],goal clearance [m],start-goal connected
+easy,1,208 x 128,13.807,31.52,1.55,1.0,True
+medium,3,208 x 128,16.489,39.566,1.55,1.0,True
+hard,7,208 x 128,18.765,47.724,1.55,1.0,True

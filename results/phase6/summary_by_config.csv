@@ -1,0 +1,7 @@
+config,runs,success [%],95% CI,falls,timeouts,runs with contact,time per metre [s/m],mean speed [m/s],mean cross-track [cm],min clearance (median) [m],min clearance (worst) [m]
+trot 0.5 safe,60,100.0,94-100%,0,0,0,3.109,0.309,3.133,0.373,0.11
+baseline 0.5 safe,60,100.0,94-100%,0,0,0,3.321,0.288,2.48,0.372,0.162
+trot 0.3 safe,60,100.0,94-100%,0,0,0,5.38,0.192,3.204,0.351,0.149
+trot 0.8 safe,60,100.0,94-100%,0,0,0,1.987,0.475,3.51,0.367,0.097
+trot 0.5 shortest,60,100.0,94-100%,0,0,0,3.129,0.31,3.212,0.126,0.02
+trot 0.5 safe no-lateral,60,100.0,94-100%,0,0,0,3.111,0.31,4.101,0.361,0.082

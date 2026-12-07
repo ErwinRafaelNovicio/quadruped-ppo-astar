@@ -1,0 +1,7 @@
+map,mode,expanded cells,search [ms],raw length [m],smoothed length [m],min clearance [m],mean clearance [m],turning [deg],segments,waypoints,all points free
+easy,shortest,4645,98.859,9.041,8.409,0.35,1.407,55.914,3,35,True
+easy,safe,6326,153.358,9.372,8.885,0.75,1.474,127.838,6,37,True
+medium,shortest,9049,167.21,10.879,10.537,0.35,0.778,304.835,8,44,True
+medium,safe,11694,237.125,12.861,12.459,0.55,0.993,423.435,42,51,True
+hard,shortest,5402,71.46,9.873,9.578,0.35,0.61,260.215,8,40,True
+hard,safe,8432,121.922,10.924,10.738,0.45,0.799,268.256,25,44,True

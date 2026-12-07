@@ -1,0 +1,27 @@
+{
+  "measured_limits": {
+    "baseline": {
+      "vx": 1.5,
+      "vy": 0.8,
+      "wz": 1.2
+    },
+    "trot": {
+      "vx": 1.5,
+      "vy": 0.8,
+      "wz": 1.2
+    }
+  },
+  "navigation_policy": "trot",
+  "safety_factor": 0.8,
+  "v_max": 1.2,
+  "w_max": 0.96,
+  "criteria": {
+    "rmse_tolerance": {
+      "vx": 0.15,
+      "vy": 0.15,
+      "wz": 0.2
+    },
+    "eval_seconds": 4.0,
+    "rule": "no falls and RMSE <= tolerance"
+  }
+}

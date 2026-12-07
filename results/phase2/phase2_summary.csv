@@ -1,0 +1,11 @@
+,baseline,trot
+"RMSE vx, forward 0.5 [m/s]",0.073,0.063
+"RMSE vy, sideways 0.3 [m/s]",0.066,0.065
+"RMSE wz, turn 1.0 [rad/s]",0.097,0.106
+falls in test script,0.0,0.0
+vx_max [m/s],1.5,1.5
+vy_max [m/s],0.8,0.8
+wz_max [rad/s],1.2,1.2
+trot share [%],82.0,94.9
+mean power [W],55.012,50.002
+cost of transport,0.984,0.874

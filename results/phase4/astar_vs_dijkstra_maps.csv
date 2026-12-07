@@ -1,0 +1,7 @@
+map,algorithm,path cost,expanded cells,search [ms]
+easy,A*,9.63,6326,130.497
+easy,Dijkstra,9.63,15327,236.915
+medium,A*,14.747,11694,175.455
+medium,Dijkstra,14.747,13037,207.356
+hard,A*,17.772,8432,133.339
+hard,Dijkstra,17.772,10671,187.509

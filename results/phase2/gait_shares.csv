@@ -1,0 +1,7 @@
+,baseline,trot
+trot (FR+RL | FL+RR),82.0,94.9
+pace (FR+RR | FL+RL),1.3,0.0
+bound (FR+FL | RR+RL),0.2,0.0
+all feet down,0.0,0.0
+flight,0.2,2.7
+other (1 or 3 feet down),16.2,2.4

@@ -1,0 +1,4 @@
+map,pairs,A* = Dijkstra cost,expanded A* (median),expanded Dijkstra (median),cells saved by A* (median %),speed-up (median x),safe longer than shortest (median %),min clearance shortest (median m),min clearance safe (median m)
+easy,50,True,3923.5,11708.0,63.675,2.478,4.701,0.35,0.65
+hard,50,True,7501.0,8767.0,21.931,1.124,12.539,0.35,0.424
+medium,50,True,6790.5,10900.0,34.804,1.48,10.954,0.35,0.5
