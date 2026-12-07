@@ -1,0 +1,13 @@
+# Phase 2+ local environment (CPU). Versions match the Kaggle training run.
+jax==0.11.1
+flax==0.12.12
+brax==0.14.2
+mujoco==4.1.0
+mujoco-mjx==4.1.0
+playground==0.2.0
+numpy
+pandas
+matplotlib
+imageio
+imageio-ffmpeg
+ipykernel

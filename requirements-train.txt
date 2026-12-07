@@ -1,0 +1,9 @@
+brax==0.14.2
+flax==0.12.12
+jax==0.11.1
+jaxlib==0.11.1
+mediapy==1.2.7
+mujoco==4.1.0
+mujoco-mjx==4.1.0
+playground==0.2.0
+warp-lang==1.20.0
