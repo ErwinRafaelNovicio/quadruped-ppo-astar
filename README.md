@@ -411,8 +411,8 @@ Next steps would be:
 - **Brax**: PPO implementation. [github.com/google/brax](https://github.com/google/brax).
 - **Reward terms** for joint acceleration, base height and trot symmetry: Stasica et al., 2025, [arXiv:2510.13488](https://arxiv.org/abs/2510.13488).
 
-**AI assistance.** To speed up the environment setup and debugging, much of the code in this project was written with an AI assistant. I set the project
-goals and design choices, ran all training and experiments, and checked the results reported here.
+**Note from the author:** To speed up the environment setup and debugging, much of the code in this project was written with the help of an AI assistant. I set the project
+goals and design choices were , ran all training and experiments, and checked the results reported here.
 
 ## License
 
